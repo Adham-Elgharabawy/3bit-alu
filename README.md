@@ -1,8 +1,12 @@
+![Project 03: 3-bit ALU](media/cover.jpg)
+
 # 3-Bit Sign-Magnitude ALU
 
-![3-bit ALU: breadboard build and a test result on the seven-segment displays](media/cover.jpg)
+**An arithmetic logic unit built from 74HC logic chips on four breadboards.**
 
 A 3-bit arithmetic logic unit that **adds, subtracts, multiplies, compares and complements** signed numbers. We built it from 74HC logic chips on four breadboards and simulated it in Logisim. The result appears on two seven-segment displays, one for the sign and one for the digit, and a red LED lights up on overflow.
+
+## At a glance
 
 | | |
 |---|---|
