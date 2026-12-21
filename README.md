@@ -13,7 +13,13 @@ A 3-bit arithmetic logic unit that **adds, subtracts, multiplies, compares and c
 | **Verified** | all 512 input combinations correct in Logisim, six test cases on the real board |
 | **Tools** | Logisim-evolution, Karnaugh maps, breadboard prototyping |
 
-Team project for **CSE121 Introduction to Logic Design** (Fall 2026, Major Task), Faculty of Engineering, Ain Shams University. Team 8: **Adham Waleid Elgharabawy (25P0427)**, Hamza Tamer Nazmy and Aly Mohamed Abdelhamid.
+Team project for **CSE121 Introduction to Logic Design** (Fall 2026, Major Task), Faculty of Engineering, Ain Shams University. Team 8.
+
+| Team member | Student code |
+|---|---|
+| **Adham Waleid Elgharabawy** | **25P0427** |
+| Hamza Tamer Nazmy | 25P0241 |
+| Aly Mohamed Abdelhamid | 25P0233 |
 
 ### On the real board
 
@@ -89,9 +95,14 @@ Test cases on the real board (the sign display is in the middle, the digit displ
 - Built and tested the circuit in **Logisim**, including the timing diagrams
 - Wrote and revised the project report together with the team
 
+## Report
+
+**[Read the full report (PDF)](docs/CSE121_ALU_Report.pdf)**: requirements, datasheet checks, block-by-block design with truth tables and K-maps, Logisim simulation and hardware tests.
+
 ## Files
 
 ```
+docs/CSE121_ALU_Report.pdf   full report (24 pages)
 media/                       cover image and hardware test animation
 logisim/alu.circ             Logisim-evolution circuit (main + subcircuits)
 images/design/               block diagram, K-maps
