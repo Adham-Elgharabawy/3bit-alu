@@ -116,3 +116,7 @@ images/hardware/             breadboard photos and test cases
 ```
 
 **Tools:** Logisim-evolution · 74HC-series logic · breadboard prototyping · Karnaugh-map minimization
+
+---
+
+More of my projects: [adham-elgharabawy.github.io](https://adham-elgharabawy.github.io)
